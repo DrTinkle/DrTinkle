@@ -8,6 +8,7 @@ Software and web developer. I build web apps, automation and AI tooling.
 
 - [Local LLM Broker](https://github.com/drtinkle/local-llm-broker): shares one local LM Studio backend between several agent sessions, with model switching and concurrency limits.
 - [Security Log Analyzer](https://github.com/drtinkle/security-log-analyzer): parses six log formats, detects suspicious patterns and classifies threats with the Claude API. [Demo](https://security-log-analyzer-five.vercel.app/)
+- [Opintodashboard](https://github.com/DrTinkle/Opintodashboard): study dashboard I built for my class. Pulls deadlines and exams from Moodle into a calendar and weekly plan, in Finnish. Zero-dependency Node.js app.
 
 ## Websites
 
