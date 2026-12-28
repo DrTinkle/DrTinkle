@@ -17,7 +17,7 @@ Software and web developer. I build web apps, automation and AI tooling.
 
 ## Games and experiments
 
-Unfinished, but playable:
+Unfinished, but playable (Coded before AIs):
 
 - [SportsBetSim](https://github.com/drtinkle/SportsBetSim): React betting simulator. [Demo](https://sportsbetsim-front.onrender.com/)
 - [Quench Quest](https://github.com/drtinkle/QuenchQuest): lemonade tycoon roguelike. [itch.io](https://drtinkle.itch.io/quenchquest/)
